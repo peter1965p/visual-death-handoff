@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Visual Death Handoff
+GenericName=Handoff
+Comment=Seite, Text oder Datei auf einem anderen Gerät weitermachen (über einen PlexCloud-Ordner)
+Exec=visual-death-handoff
+Icon=visual-death-handoff
+Terminal=false
+Categories=Network;Utility;
+Keywords=handoff;weitergeben;zwischenablage;senden;plexcloud;
+StartupWMClass=visual-death-handoff

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Visual Death Handoff
+Comment=Empfängt Seiten, Texte und Dateien von deinen anderen Geräten
+Exec=visual-death-handoff
+Icon=visual-death-handoff
+Terminal=false
+X-KDE-autostart-after=panel
+X-GNOME-Autostart-enabled=true

@@ -1,0 +1,2 @@
+#!/bin/sh
+PYTHONPATH=/usr/lib/visual-death-handoff exec /usr/bin/python3 -m vdhandoff "$@"
